@@ -1,1 +1,1 @@
-Another change from MAIN branch
+This line is from BRANCH2
